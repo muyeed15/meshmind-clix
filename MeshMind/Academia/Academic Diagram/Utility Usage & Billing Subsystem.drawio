@@ -1,0 +1,96 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2">
+  <diagram name="Page-1" id="yr45Jc85Y0oDY-yaXSGE">
+    <mxGraphModel dx="1896" dy="1188" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-21" value="Utility Usage &amp; Billing Subsystem" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="168" width="1138" height="252" as="geometry" />
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-22" value="Record Usage Data" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="55" y="230" width="168" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-23" value="Calculate Balance" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="58" y="356" width="163" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-24" value="Process Payment/Recharge" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="805" y="230" width="227" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-25" value="View Usage History" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="347" y="230" width="171" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-26" value="View Current Balance" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="521" y="356" width="189" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-27" value="Set Utility Rates" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="972" y="356" width="151" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-28" value="Analyze Consumption" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="568" y="230" width="187" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-29" value="User/Client" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="498" y="20" width="98" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-30" value="Administrator" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1193" y="193" width="113" height="113" as="geometry" />
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-31" value="IoT Device" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="94" y="24" width="89" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-32" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.6;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="VaVP-wfT-6oGXIlbFKIO-29" target="VaVP-wfT-6oGXIlbFKIO-24">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="919" y="143" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-33" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.82;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="VaVP-wfT-6oGXIlbFKIO-29" target="VaVP-wfT-6oGXIlbFKIO-25">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="432" y="143" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-34" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.66;entryX=0;entryY=0.14;rounded=0;" edge="1" parent="1" source="VaVP-wfT-6oGXIlbFKIO-29" target="VaVP-wfT-6oGXIlbFKIO-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="312" y="143" />
+              <mxPoint x="312" y="331" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-35" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.82;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="VaVP-wfT-6oGXIlbFKIO-29" target="VaVP-wfT-6oGXIlbFKIO-28">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="661" y="143" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-36" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.7;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="VaVP-wfT-6oGXIlbFKIO-30" target="VaVP-wfT-6oGXIlbFKIO-27">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1048" y="331" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-37" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.51;exitY=1.01;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="VaVP-wfT-6oGXIlbFKIO-31" target="VaVP-wfT-6oGXIlbFKIO-22">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-38" value="" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="VaVP-wfT-6oGXIlbFKIO-22" target="VaVP-wfT-6oGXIlbFKIO-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VaVP-wfT-6oGXIlbFKIO-39" value="" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=1;entryY=0.14;rounded=0;" edge="1" parent="1" source="VaVP-wfT-6oGXIlbFKIO-24" target="VaVP-wfT-6oGXIlbFKIO-26">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="919" y="331" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

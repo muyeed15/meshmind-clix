@@ -1,0 +1,109 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2">
+  <diagram name="Page-1" id="opw6pKoBW0IcvjBkOgnC">
+    <mxGraphModel dx="1580" dy="990" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-1" value="User Management Subsystem" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="220" y="653" width="1167" height="326" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-2" value="Register Account" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="509" y="915" width="154" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-3" value="Login/Authenticate" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="781" y="915" width="174" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-4" value="Manage Profile" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1005" y="915" width="140" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-5" value="Submit Feedback" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1195" y="915" width="157" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-6" value="Manage User Accounts" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="489.5" y="796.5" width="193" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-7" value="View User Activity Logs" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="255" y="678" width="200" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-8" value="Ban/Unban Client" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="489.5" y="678" width="162" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-9" value="" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;rotation=-75;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="400" width="98" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-10" value="Administrator" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="560" y="397" width="113" height="113" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-11" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.55;entryX=0.78;entryY=0;rounded=0;" edge="1" parent="1" source="bsRCBE5gKvrRiP1rnnII-9" target="bsRCBE5gKvrRiP1rnnII-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="751" y="890" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-12" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.57;entryX=0.74;entryY=0;rounded=0;" edge="1" parent="1" source="bsRCBE5gKvrRiP1rnnII-9" target="bsRCBE5gKvrRiP1rnnII-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="961" y="890" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-13" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.59;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="bsRCBE5gKvrRiP1rnnII-9" target="bsRCBE5gKvrRiP1rnnII-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1075" y="890" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-14" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.69;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="bsRCBE5gKvrRiP1rnnII-9" target="bsRCBE5gKvrRiP1rnnII-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1273" y="890" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-15" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.74;entryX=0.37;entryY=0;rounded=0;" edge="1" parent="1" source="bsRCBE5gKvrRiP1rnnII-10" target="bsRCBE5gKvrRiP1rnnII-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="817" y="628" />
+              <mxPoint x="817" y="890" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-16" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.92;entryX=0.63;entryY=-0.01;rounded=0;" edge="1" parent="1" source="bsRCBE5gKvrRiP1rnnII-10" target="bsRCBE5gKvrRiP1rnnII-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="741" y="742" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-17" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.64;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="bsRCBE5gKvrRiP1rnnII-10" target="bsRCBE5gKvrRiP1rnnII-7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="355" y="628" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-18" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.14;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="bsRCBE5gKvrRiP1rnnII-10" target="bsRCBE5gKvrRiP1rnnII-8">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="586" y="628" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-19" value="" style="dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=0.5;exitY=0.99;entryX=0.47;entryY=0;rounded=0;" edge="1" parent="1" source="bsRCBE5gKvrRiP1rnnII-6" target="bsRCBE5gKvrRiP1rnnII-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-20" value="" style="dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.42;entryY=-0.01;rounded=0;" edge="1" parent="1" source="bsRCBE5gKvrRiP1rnnII-8" target="bsRCBE5gKvrRiP1rnnII-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-21" value="&lt;div style=&quot;text-align: left;&quot;&gt;&lt;br&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="760" y="510" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="bsRCBE5gKvrRiP1rnnII-22" value="User/Client" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1028.5" y="430" width="81" height="46" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

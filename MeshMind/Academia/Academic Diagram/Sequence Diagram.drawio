@@ -1,0 +1,316 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="25.0.2">
+  <diagram name="Page-1" id="fzJ1zV4hDo5LZH-uwvc6">
+    <mxGraphModel dx="1706" dy="819" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-1" value="Client" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="150" height="2176" as="geometry" />
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-2" value="Admin" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" vertex="1" parent="1">
+          <mxGeometry x="220" y="20" width="150" height="2176" as="geometry" />
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-3" value="System" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" vertex="1" parent="1">
+          <mxGeometry x="426" y="20" width="150" height="2176" as="geometry" />
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-4" value="Database" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};size=65;" vertex="1" parent="1">
+          <mxGeometry x="901" y="20" width="150" height="2176" as="geometry" />
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-5" value="Register/Login" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-1" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="307" y="123" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-6" value="Store User Details (user_table)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="171" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-7" value="Confirm Storage" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-4" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="219" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-8" value="Account Confirmed" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="267" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-9" value="Request IoT Registration" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-1" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="307" y="315" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-10" value="Create Request (request_table, pending_request_table)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="363" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-11" value="Review Request" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-2" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="407" y="411" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-12" value="Update Request Status" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="459" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-13" value="Create IoT Entry (iot_table, active_iot_table)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="507" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-14" value="IoT Status Update" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="555" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-15" value="View Utility Usage" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-1" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="307" y="603" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-16" value="Fetch Usage Data (usage_table)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="651" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-17" value="Return Usage Data" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-4" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="699" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-18" value="Display Usage" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="747" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-19" value="Make Payment" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-1" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="307" y="795" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-20" value="Process Payment (recharge_table)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="843" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-21" value="Update Balance (balance_table)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="891" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-22" value="Confirm Payment" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="939" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-23" value="Submit Feedback" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-1" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="307" y="987" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-24" value="Store Feedback (feedback_table)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="1035" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-25" value="Notify Admin" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="1083" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-26" value="Register Outage" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-2" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="407" y="1131" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-27" value="Create Outage (outage_table, active_outage_table)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="1179" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-28" value="Map Impact (outage_mapping_table)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="1227" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-29" value="Classify Impact (high/medium/low_impact_table)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="1275" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-30" value="Send Outage Alert" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="1323" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-31" value="Monitor System" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-2" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="407" y="1371" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-32" value="Fetch Statistics" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="1419" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-33" value="Return Data" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-4" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="1467" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-34" value="Display Dashboard" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="410" y="1515" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-35" value="Update IoT Status" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-2" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="407" y="1563" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-36" value="Change Status (active/inactive/banned)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="1611" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-37" value="Notify Status Change" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="1659" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-38" value="Resolve Outage" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-2" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="407" y="1707" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-39" value="Update Status (resolved_outage_table)" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="1755" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-40" value="Send Resolution Notice" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="1803" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-41" value="Monitor Balances" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="1851" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-42" value="Low Balance Alert" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-4" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="1899" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-43" value="Send Payment Reminder" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="1947" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-44" value="Check Usage Patterns" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="747" y="1995" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-45" value="Usage Alerts" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-4" target="pXYsJOm8yOd-vXRnLHuf-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="2043" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pXYsJOm8yOd-vXRnLHuf-46" value="Send Usage Notifications" style="verticalAlign=bottom;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=2 3;endArrow=block;" edge="1" parent="1" source="pXYsJOm8yOd-vXRnLHuf-3" target="pXYsJOm8yOd-vXRnLHuf-1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="310" y="2091" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

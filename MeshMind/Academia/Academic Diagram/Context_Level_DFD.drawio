@@ -1,0 +1,53 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2">
+  <diagram name="Page-1" id="FqxGD5-tkJkHuW3MSf-Q">
+    <mxGraphModel dx="948" dy="594" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="whPYhQ7mtcYGJzDPWr5N-1" value="User/Client" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="48" y="240" width="143" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="whPYhQ7mtcYGJzDPWr5N-2" value="Administrator" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="241" y="240" width="158" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="whPYhQ7mtcYGJzDPWr5N-3" value="Utility Provider" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="449" y="240" width="169" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="whPYhQ7mtcYGJzDPWr5N-4" value="IoT Device" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="668" y="240" width="134" height="54" as="geometry" />
+        </mxCell>
+        <mxCell id="whPYhQ7mtcYGJzDPWr5N-5" value="CLIX Utility&#xa;Management&#xa;System" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="312" y="344" width="230" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="whPYhQ7mtcYGJzDPWr5N-6" value="" style="curved=1;startArrow=block;endArrow=block;exitX=0.5;exitY=1;entryX=0;entryY=0.27;rounded=0;" edge="1" parent="1" source="whPYhQ7mtcYGJzDPWr5N-1" target="whPYhQ7mtcYGJzDPWr5N-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="119" y="319" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPYhQ7mtcYGJzDPWr5N-7" value="" style="curved=1;startArrow=block;endArrow=block;exitX=0.5;exitY=1;entryX=0.12;entryY=0;rounded=0;" edge="1" parent="1" source="whPYhQ7mtcYGJzDPWr5N-2" target="whPYhQ7mtcYGJzDPWr5N-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="320" y="319" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPYhQ7mtcYGJzDPWr5N-8" value="" style="curved=1;startArrow=block;endArrow=block;exitX=0.5;exitY=1;entryX=0.88;entryY=0;rounded=0;" edge="1" parent="1" source="whPYhQ7mtcYGJzDPWr5N-3" target="whPYhQ7mtcYGJzDPWr5N-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="533" y="319" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="whPYhQ7mtcYGJzDPWr5N-9" value="" style="curved=1;startArrow=block;endArrow=block;exitX=0.5;exitY=1;entryX=1;entryY=0.27;rounded=0;" edge="1" parent="1" source="whPYhQ7mtcYGJzDPWr5N-4" target="whPYhQ7mtcYGJzDPWr5N-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="735" y="319" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

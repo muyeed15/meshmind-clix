@@ -1,0 +1,95 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/26.2.2 Chrome/134.0.6998.178 Electron/35.1.2 Safari/537.36" version="26.2.2">
+  <diagram name="Page-1" id="LnzOePYZXicQM-o57C97">
+    <mxGraphModel dx="1724" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-1" value="CLIX Utility Management System" style="whiteSpace=wrap;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="20" y="194" width="1183" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-2" value="User Management" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="55" y="219" width="162" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-3" value="IoT Device Management" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="267" y="219" width="205" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-4" value="Outage Management" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="521" y="219" width="181" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-5" value="Utility Usage &amp; Billing" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="977" y="219" width="191" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-6" value="Notification System" style="shape=hexagon;perimeter=hexagonPerimeter2;fixedSize=1;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="753" y="219" width="174" height="39" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-7" value="User/Client" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="771" y="33" width="98" height="98" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-8" value="Administrator" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="196" y="25" width="113" height="113" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-9" value="Utility Provider" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="550" y="20" width="124" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-10" value="IoT Device" style="ellipse;aspect=fixed;strokeWidth=2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1008" y="37" width="89" height="89" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-11" value="" style="startArrow=none;endArrow=block;exitX=0.5;exitY=0;entryX=0;entryY=0.5;rounded=0;edgeStyle=orthogonalEdgeStyle;entryDx=0;entryDy=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="fWv11h-Wp2FulU9eFwyW-7" target="fWv11h-Wp2FulU9eFwyW-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="10" />
+              <mxPoint x="30" y="10" />
+              <mxPoint x="30" y="239" />
+              <mxPoint x="40" y="239" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-12" value="" style="startArrow=none;endArrow=block;exitX=1;exitY=1;entryX=0;entryY=0.17;rounded=0;exitDx=0;exitDy=0;" edge="1" parent="1" source="fWv11h-Wp2FulU9eFwyW-7" target="fWv11h-Wp2FulU9eFwyW-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-13" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.61;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="fWv11h-Wp2FulU9eFwyW-7" target="fWv11h-Wp2FulU9eFwyW-6">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="169" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-14" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0;exitY=0.88;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="fWv11h-Wp2FulU9eFwyW-8" target="fWv11h-Wp2FulU9eFwyW-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="136" y="169" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-15" value="" style="curved=1;startArrow=none;endArrow=block;exitX=1;exitY=0.88;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="fWv11h-Wp2FulU9eFwyW-8" target="fWv11h-Wp2FulU9eFwyW-3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="369" y="169" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-16" value="" style="startArrow=none;endArrow=block;exitX=1;exitY=0.69;entryX=0.21;entryY=0;rounded=0;" edge="1" parent="1" source="fWv11h-Wp2FulU9eFwyW-8" target="fWv11h-Wp2FulU9eFwyW-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-17" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="fWv11h-Wp2FulU9eFwyW-9" target="fWv11h-Wp2FulU9eFwyW-4">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-18" value="" style="startArrow=none;endArrow=block;exitX=0;exitY=0.91;entryX=1;entryY=0.29;rounded=0;" edge="1" parent="1" source="fWv11h-Wp2FulU9eFwyW-10" target="fWv11h-Wp2FulU9eFwyW-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-19" value="" style="startArrow=none;endArrow=block;exitX=0;exitY=1.01;entryX=1;entryY=0.2;rounded=0;" edge="1" parent="1" source="fWv11h-Wp2FulU9eFwyW-10" target="fWv11h-Wp2FulU9eFwyW-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fWv11h-Wp2FulU9eFwyW-20" value="" style="curved=1;startArrow=none;endArrow=block;exitX=0.62;exitY=1.01;entryX=0.5;entryY=0;rounded=0;" edge="1" parent="1" source="fWv11h-Wp2FulU9eFwyW-10" target="fWv11h-Wp2FulU9eFwyW-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1073" y="169" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
